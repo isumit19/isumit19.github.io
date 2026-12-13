@@ -4,23 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sumit Soni — Senior Software Engineer at Google</title>
-  <meta name="description" content="Sumit Soni is a Senior Software Engineer at Google in Bangalore building high-scale distributed caching, Search reliability, and LLM serving infrastructure. Previously Software Engineer at Microsoft; B.Tech CSE, MNIT Jaipur." />
-  <meta name="keywords" content="Sumit Soni, Google, Senior Software Engineer, Distributed Systems, Search Caching, AI Overviews, AI Mode, Microsoft, MNIT Jaipur, isumit19" />
+  <meta name="description" content="Sumit Soni is a Senior Software Engineer at Google in Bangalore working on distributed caching, low-latency serving, and reliability infrastructure for Google Search. Previously Software Engineer at Microsoft; B.Tech CSE, MNIT Jaipur." />
+  <meta name="keywords" content="Sumit Soni, Google, Senior Software Engineer, Distributed Systems, Search Infrastructure, Microsoft, MNIT Jaipur, isumit19" />
   <meta name="author" content="Sumit Soni" />
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
   <link rel="canonical" href="https://isumit19.github.io/" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Sumit Soni — Senior Software Engineer at Google" />
-  <meta property="og:description" content="Building high-scale distributed caching and reliability infrastructure for Google Search, AI Overviews, and AI Mode." />
+  <meta property="og:description" content="Senior Software Engineer at Google working on distributed caching, low-latency serving, and reliability infrastructure. Previously at Microsoft." />
   <meta property="og:url" content="https://isumit19.github.io/" />
+  <meta property="og:image" content="https://isumit19.github.io/img/profile-pic.jpg" />
   <meta property="profile:first_name" content="Sumit" />
   <meta property="profile:last_name" content="Soni" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Sumit Soni — Senior Software Engineer at Google" />
-  <meta name="twitter:description" content="Senior Software Engineer at Google (Search Caching & Serving Infrastructure). Previously Microsoft." />
+  <meta name="twitter:description" content="Senior Software Engineer at Google. Previously Microsoft. B.Tech CSE, MNIT Jaipur." />
+  <meta name="twitter:image" content="https://isumit19.github.io/img/profile-pic.jpg" />
 
   <!-- Structured Data (JSON-LD) for Google Search -->
   <script type="application/ld+json">
@@ -29,6 +32,7 @@
     "@type": "Person",
     "name": "Sumit Soni",
     "url": "https://isumit19.github.io/",
+    "image": "https://isumit19.github.io/img/profile-pic.jpg",
     "email": "mailto:ssoni01999@gmail.com",
     "jobTitle": "Senior Software Engineer",
     "worksFor": {
@@ -51,10 +55,10 @@
       "addressCountry": "IN"
     },
     "knowsAbout": [
+      "Distributed Systems",
       "Distributed Caching",
       "High-Throughput Serving Systems",
-      "LLM Serving Reliability",
-      "Google Search Infrastructure",
+      "Reliability Engineering",
       "Kotlin",
       "Java",
       "C++",
@@ -63,7 +67,10 @@
     ],
     "sameAs": [
       "https://www.linkedin.com/in/isumit19",
-      "https://github.com/isumit19"
+      "https://github.com/isumit19",
+      "https://medium.com/@isumit19",
+      "https://twitter.com/isumit19",
+      "https://www.instagram.com/isumit19/"
     ]
   }
   </script>
@@ -78,7 +85,6 @@
       --text-muted: #475569;
       --accent: #2563eb;
       --accent-soft: rgba(37, 99, 235, 0.08);
-      --accent-hover: #1d4ed8;
       --tag-bg: #f1f5f9;
       --tag-text: #334155;
       --shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
@@ -93,21 +99,13 @@
       --text-muted: #94a3b8;
       --accent: #60a5fa;
       --accent-soft: rgba(96, 165, 250, 0.12);
-      --accent-hover: #93c5fd;
       --tag-bg: #1e293b;
       --tag-text: #cbd5e1;
       --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -119,12 +117,11 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 28px 24px 72px;
+      padding: 28px 24px 64px;
     }
 
-    /* Top Navigation */
     header {
       display: flex;
       justify-content: space-between;
@@ -140,22 +137,14 @@
       text-decoration: none;
     }
 
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-
+    nav { display: flex; align-items: center; gap: 20px; }
     nav a {
       font-size: 0.9rem;
       color: var(--text-muted);
       text-decoration: none;
       transition: color 0.15s ease;
     }
-
-    nav a:hover {
-      color: var(--text);
-    }
+    nav a:hover { color: var(--text); }
 
     .theme-btn {
       background: var(--surface);
@@ -167,135 +156,104 @@
       cursor: pointer;
       transition: all 0.15s ease;
     }
-
-    .theme-btn:hover {
-      color: var(--text);
-      background: var(--surface-hover);
-    }
+    .theme-btn:hover { color: var(--text); background: var(--surface-hover); }
 
     /* Hero */
     .hero {
-      padding-bottom: 36px;
+      padding-bottom: 34px;
       border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      margin-bottom: 16px;
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow);
+      flex-shrink: 0;
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
       font-size: 0.82rem;
       font-weight: 600;
       color: var(--accent);
       background: var(--accent-soft);
       padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 16px;
+      margin-bottom: 8px;
     }
 
     .hero h1 {
-      font-size: 2.5rem;
+      font-size: 2.35rem;
       font-weight: 800;
       letter-spacing: -0.035em;
       line-height: 1.15;
-      margin-bottom: 14px;
     }
 
     .hero p {
-      font-size: 1.08rem;
+      font-size: 1.04rem;
       color: var(--text-muted);
-      max-width: 680px;
-      margin-bottom: 24px;
+      max-width: 650px;
+      margin-bottom: 22px;
     }
+
+    .hero strong { color: var(--text); font-weight: 600; }
 
     .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 9px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 9px 16px;
+      padding: 8px 15px;
       border-radius: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
       text-decoration: none;
-      transition: all 0.15s ease;
       border: 1px solid var(--border);
       color: var(--text);
       background: var(--surface);
+      transition: all 0.15s ease;
     }
 
     .btn:hover {
       background: var(--surface-hover);
+      border-color: var(--text-muted);
       transform: translateY(-1px);
     }
 
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-      color: #ffffff;
-    }
-
-    /* Highlights Strip */
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin: 28px 0 36px;
-    }
-
-    .metric-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px 18px;
-      box-shadow: var(--shadow);
-    }
-
-    .metric-value {
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-
-    .metric-label {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      line-height: 1.4;
-    }
-
     /* Sections */
-    section {
-      margin-top: 38px;
-    }
+    section { margin-top: 36px; }
 
     h2 {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     /* Experience */
     .role {
-      padding: 20px 22px;
+      padding: 18px 20px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       box-shadow: var(--shadow);
     }
 
@@ -305,73 +263,36 @@
       align-items: baseline;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
 
-    .role-company {
-      font-size: 1.1rem;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-    }
+    .role-company { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.015em; }
+    .role-dates { font-size: 0.84rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    .role-title { font-size: 0.9rem; color: var(--accent); font-weight: 500; margin-bottom: 8px; }
+    .role p { color: var(--text-muted); font-size: 0.92rem; }
 
-    .role-dates {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .role-title {
-      font-size: 0.92rem;
-      color: var(--accent);
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-
-    .role ul {
-      margin-left: 18px;
-      color: var(--text-muted);
-      font-size: 0.93rem;
-    }
-
-    .role li {
-      margin-bottom: 8px;
-    }
-
-    .role li:last-child {
-      margin-bottom: 0;
-    }
-
-    .role strong {
-      color: var(--text);
-      font-weight: 600;
-    }
-
-    /* Skills */
-    .skills-grid {
+    /* Skills & Background */
+    .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 14px;
     }
 
-    .skill-group {
+    .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 18px 20px;
+      box-shadow: var(--shadow);
     }
 
-    .skill-group h3 {
+    .card h3 {
       font-size: 0.92rem;
-      font-weight: 600;
-      margin-bottom: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
     }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
     .tag {
       font-size: 0.82rem;
       background: var(--tag-bg);
@@ -381,73 +302,30 @@
       font-weight: 500;
     }
 
-    /* Recognition & Education */
-    .two-col {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 20px;
-    }
-
-    .card h3 {
-      font-size: 0.96rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .card ul {
-      margin-left: 16px;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-
-    .card li {
-      margin-bottom: 6px;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-bottom: 4px;
-    }
-
-    .card strong {
-      color: var(--text);
-    }
+    .card p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 4px; }
+    .card strong { color: var(--text); }
 
     /* Footer */
     footer {
-      margin-top: 52px;
-      padding-top: 22px;
+      margin-top: 48px;
+      padding-top: 20px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
     }
 
-    footer a {
-      color: var(--text-muted);
-      text-decoration: none;
-    }
+    footer a { color: var(--text-muted); text-decoration: none; }
+    footer a:hover { color: var(--accent); }
 
-    footer a:hover {
-      color: var(--accent);
-    }
-
-    @media (max-width: 680px) {
+    @media (max-width: 640px) {
+      .hero-top { flex-direction: column; align-items: flex-start; gap: 14px; }
       .hero h1 { font-size: 2rem; }
-      .metrics { grid-template-columns: 1fr; }
-      .skills-grid, .two-col { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
       nav a { display: none; }
     }
   </style>
@@ -458,40 +336,33 @@
       <a class="brand" href="#">Sumit Soni</a>
       <nav>
         <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#recognition">Recognition</a>
-        <button class="theme-btn" id="themeToggle" aria-label="Toggle color theme">Theme</button>
+        <a href="#focus">Focus</a>
+        <a href="#education">Education</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle color theme">Dark</button>
       </nav>
     </header>
 
     <main>
       <div class="hero">
-        <div class="eyebrow">Senior Software Engineer &middot; Google Search &middot; Bangalore</div>
-        <h1>Sumit Soni</h1>
+        <div class="hero-top">
+          <img class="avatar" src="img/profile-pic.jpg" alt="Sumit Soni" onerror="this.style.display='none'" />
+          <div>
+            <div class="eyebrow">Senior Software Engineer &middot; Google &middot; Bangalore</div>
+            <h1>Sumit Soni</h1>
+          </div>
+        </div>
         <p>
-          Building high-scale distributed caching and serving reliability infrastructure for
-          <strong>Google Search</strong>, <strong>AI Overviews</strong>, and <strong>AI Mode</strong>
-          to keep Search fast and resilient during massive global traffic spikes.
+          Working on high-scale distributed caching, low-latency serving, and reliability
+          infrastructure for <strong>Google Search</strong> and AI experiences. Previously a
+          Software Engineer at <strong>Microsoft</strong>.
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/isumit19" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://www.linkedin.com/in/isumit19" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/isumit19" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://medium.com/@isumit19" target="_blank" rel="noopener">Medium</a>
+          <a class="btn" href="https://twitter.com/isumit19" target="_blank" rel="noopener">X / Twitter</a>
+          <a class="btn" href="https://www.instagram.com/isumit19/" target="_blank" rel="noopener">Instagram</a>
           <a class="btn" href="mailto:ssoni01999@gmail.com">Email</a>
-        </div>
-      </div>
-
-      <div class="metrics" aria-label="Selected impact highlights">
-        <div class="metric-card">
-          <div class="metric-value">7.3–13.2 ms</div>
-          <div class="metric-label">Faster AI Overview initial render latency via real-time spike caching</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-value">88–95%</div>
-          <div class="metric-label">Spike cache hit rate safeguarding AI Mode during global events</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-value">0.73 ms</div>
-          <div class="metric-label">End-to-end core Google Search latency reduction</div>
         </div>
       </div>
 
@@ -503,15 +374,12 @@
             <span class="role-company">Google</span>
             <span class="role-dates">July 2022 – Present &middot; Bangalore, India</span>
           </div>
-          <div class="role-title">Senior Software Engineer (L5) — Search Caching &amp; Serving Infrastructure</div>
-          <ul>
-            <li><strong>Real-Time AI Search Spike Caching (AI Overviews &amp; AI Mode):</strong> Architected and launched real-time traffic-spike detection with asynchronous on-demand cache filling for LLM-backed Search experiences, cutting cache fill latency from over a week to ~1 minute, serving millions of newly cached queries/day, reducing TPU compute overhead, and delivering <strong>7.3 ms faster initial render latency</strong> (up to <strong>13.2 ms</strong> on key AI Overview slices).</li>
-            <li><strong>Tiered Break-Glass Reliability for Global Events:</strong> Designed a two-tier spike caching architecture (steady-state quality-parity tier + short-TTL break-glass tier with proactive refills) safeguarding AI Mode and Search during global surges (<strong>2026 Winter Olympics, Cricket &amp; FIFA World Cups</strong>), achieving <strong>88–95% hit rates</strong> on spiky traffic (~6s avg freshness) and <strong>3.6 ms faster AI Mode initial render latency</strong>.</li>
-            <li><strong>Conversational Follow-Up Caching &amp; Observability:</strong> Built pair-keyed (Turn 1, Turn 2) spike detection and contextual follow-up caching (<strong>17x–60x hits per fill</strong> vs. naive single-turn triggering); authored unified real-time cache error-attribution metrics and operational dashboards to catch low-QPS cached failure spikes ahead of global SLO breaches.</li>
-            <li><strong>Break-Glass Cache Foundations &amp; Ads Protection:</strong> Led design and implementation of asynchronous cache-fill flows (<strong>&gt;50% hit rate</strong> with zero extra CPU overhead during spikes) and upstream traffic-control signals protecting ads serving (&le;0.2% max budget impact during extreme surges); drove load testing, DMA compliance, and productionization across Search surfaces.</li>
-            <li><strong>Core Search Latency &amp; Reliability:</strong> Optimized response-metadata tree traversal in core Search serving for a <strong>0.73 ms end-to-end Search latency reduction</strong>; built contention-debugging CLI/dashboard tooling and resolved 40+ production and pre-production crashes.</li>
-            <li><strong>Technical Leadership:</strong> Java &amp; Kotlin Readability reviewer, code owner across Search caching SDKs and load-testing infrastructure, and SWE intern host/mentor (2024, 2025).</li>
-          </ul>
+          <div class="role-title">Senior Software Engineer — Search Infrastructure</div>
+          <p>
+            Designing and scaling distributed caching, traffic resilience, and serving reliability
+            systems across Google Search and AI-powered search experiences. Focused on low-latency
+            architecture, high-throughput serving, observability, and engineering quality.
+          </p>
         </article>
 
         <article class="role">
@@ -519,28 +387,31 @@
             <span class="role-company">Microsoft</span>
             <span class="role-dates">June 2021 – July 2022 &middot; Noida, India</span>
           </div>
-          <div class="role-title">Software Engineer (L60) — Word Native</div>
-          <ul>
-            <li>Redesigned Microsoft Word to adopt Microsoft's <strong>Fluid Framework</strong> collaborative data model for real-time co-authoring, improving performance by <strong>5x</strong>; partnered with feature crews to migrate legacy codebases to modern C++ OOP architectures. Promoted to L60 in 8 months.</li>
-          </ul>
-        </article>
-
-        <article class="role">
-          <div class="role-header">
-            <span class="role-company">Microsoft</span>
-            <span class="role-dates">May 2020 – July 2020 &middot; Hyderabad, India</span>
-          </div>
-          <div class="role-title">Software Engineer Intern — Digital Security &amp; Risk Engineering</div>
-          <ul>
-            <li>Built an Azure-backed email automation bot to classify sentiment and answer customer queries, automating <strong>70–80%</strong> of recurring responses and reducing team workload and manual errors.</li>
-          </ul>
+          <div class="role-title">Software Engineer — Word Native</div>
+          <p>
+            Worked on redesigning Microsoft Word's collaborative data architecture using the Fluid
+            Framework and modern C++, partnering across feature teams to improve real-time
+            co-authoring performance. Previously interned with Microsoft's Digital Security &amp;
+            Risk Engineering team (Summer 2020, Hyderabad).
+          </p>
         </article>
       </section>
 
-      <section id="skills">
-        <h2>Technical Focus</h2>
-        <div class="skills-grid">
-          <div class="skill-group">
+      <section id="focus">
+        <h2>Focus Areas &amp; Technologies</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Systems &amp; Domains</h3>
+            <div class="tags">
+              <span class="tag">Distributed Systems</span>
+              <span class="tag">Distributed Caching</span>
+              <span class="tag">Low-Latency Serving</span>
+              <span class="tag">Reliability Engineering</span>
+              <span class="tag">AI / LLM Serving</span>
+              <span class="tag">Observability</span>
+            </div>
+          </div>
+          <div class="card">
             <h3>Languages</h3>
             <div class="tags">
               <span class="tag">Kotlin</span>
@@ -549,42 +420,23 @@
               <span class="tag">Go</span>
               <span class="tag">Python</span>
               <span class="tag">SQL</span>
-              <span class="tag">Protocol Buffers</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <h3>Systems &amp; Infrastructure</h3>
-            <div class="tags">
-              <span class="tag">Distributed Caching</span>
-              <span class="tag">High-Throughput Serving</span>
-              <span class="tag">LLM Serving Reliability</span>
-              <span class="tag">Async Pipelines</span>
-              <span class="tag">A/B Experimentation</span>
-              <span class="tag">Load Testing</span>
-              <span class="tag">Observability</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="recognition">
-        <h2>Recognition &amp; Education</h2>
-        <div class="two-col">
+      <section id="education">
+        <h2>Education &amp; Community</h2>
+        <div class="grid-2">
           <div class="card">
-            <h3>Awards &amp; Recognition</h3>
-            <ul>
-              <li><strong>Google Search Tech Impact Award (2024)</strong> — Search Traffic Spike Handling</li>
-              <li><strong>6 Spot Bonuses</strong> (2026 Winter Olympics, FIFA World Cup 2026, Break-Glass Cache Launch, Search Reliability) &amp; <strong>29 Peer Bonuses</strong></li>
-              <li><strong>Java &amp; Kotlin Readability Reviewer</strong> at Google</li>
-              <li>Google Kickstart Round G Global Rank 1826; International Olympiad of Mathematics Global Rank 149 (1st in State)</li>
-            </ul>
+            <h3>MNIT Jaipur</h3>
+            <p><strong>B.Tech in Computer Science &amp; Engineering</strong></p>
+            <p>2017 – 2021 &middot; Jaipur, India</p>
           </div>
           <div class="card">
-            <h3>Education</h3>
-            <p><strong>MNIT Jaipur</strong></p>
-            <p>B.Tech in Computer Science &amp; Engineering</p>
-            <p>Aug 2017 – May 2021 &middot; CGPA: <strong>8.86 / 10</strong></p>
-            <p style="margin-top: 10px;">Core Team Member, <strong>Zine Research &amp; Robotics</strong></p>
+            <h3>Activities &amp; Interests</h3>
+            <p>Former Core Team Member, <strong>Zine Research &amp; Robotics</strong> (MNIT Jaipur).</p>
+            <p>Interested in distributed systems, systems performance, and mentoring engineers.</p>
           </div>
         </div>
       </section>
@@ -595,6 +447,9 @@
       <span>
         <a href="https://www.linkedin.com/in/isumit19" target="_blank" rel="noopener">LinkedIn</a> &middot;
         <a href="https://github.com/isumit19" target="_blank" rel="noopener">GitHub</a> &middot;
+        <a href="https://medium.com/@isumit19" target="_blank" rel="noopener">Medium</a> &middot;
+        <a href="https://twitter.com/isumit19" target="_blank" rel="noopener">X</a> &middot;
+        <a href="https://www.instagram.com/isumit19/" target="_blank" rel="noopener">Instagram</a> &middot;
         <a href="mailto:ssoni01999@gmail.com">ssoni01999@gmail.com</a>
       </span>
     </footer>
